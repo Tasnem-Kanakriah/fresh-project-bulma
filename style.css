@@ -1,0 +1,90 @@
+:root {
+    --my-primary: rgb(243, 146, 0);
+}
+.is-orange {
+    background-color: var(--my-primary) !important;
+}
+.has-text-orange {
+    color: var(--my-primary) !important;
+}
+.is-rounded {
+    border-radius: 9.1px !important;
+}
+.container {
+    max-width: 1152px !important;
+}
+.container .hero-foot .tabs ul {
+    margin: 0 auto !important;
+}
+.container .hero-foot .tabs ul, 
+form .button {
+    width: fit-content;
+}
+.container .hero-foot .tabs ul li a {
+    width: 120px;
+    height: 77px;
+}
+p.underline-subtitle::after {
+    position: absolute;
+    content: '';
+    bottom: -16px;
+    left: 50%;
+    translate: -50%;
+    width: 80px;
+    height: 2.5px;
+    margin: 0 auto;
+    background-color: var(--my-primary);
+}
+.cell {
+    justify-items: center;
+}
+.tech {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    border-radius: 50%;
+    border: solid 1px #e3e3e3;
+    transition: all 0.5s;
+}
+.tech:hover {
+    transform: translateY(-10px);
+}
+.tech:hover i {
+    transition: all 0.5s;
+    color: var(--my-primary) !important;
+}
+.tech i {
+    font-size: 30px;
+}
+.media-left img {
+    border-radius: 50%;
+}
+form {
+    width: 600px;
+    margin: 0 auto;
+}
+form .grid .cell:last-of-type {
+    justify-self: end;
+}
+footer .column div:hover:not(:first-of-type),
+footer .column:last-of-type .columns .column i:hover {
+    cursor: pointer ;
+    color: #fff !important;
+}
+.back-to-top {
+    position: fixed;
+    right: 30px;
+    bottom: 30px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: #fff;
+    cursor: pointer;
+}
+.back-to-top:hover {
+    background-color: var(--my-primary) !important;
+    transition: all 0.3s;
+}
